@@ -107,20 +107,6 @@ By **AhmadDev** | [@t8nee](https://t.me/t8nee)
 
 ---
 
-## ⚙️ الخطافات / Hooks
-
-| الهدف / Target | الطريقة / Method | الوظيفة / Purpose |
-|---|---|---|
-| CLLocationManager | startUpdatingLocation | إرسال إحداثيات مزيفة / Fake GPS coordinates |
-| CLLocationManager | stopUpdatingLocation | معالجة الإيقاف / Handle stop |
-| CLLocationManager | requestLocation | طلب موقع واحد مزيف / Fake single request |
-| CLLocationManager | startUpdatingHeading | بوصلة مزيفة / Fake compass heading |
-| CLLocationManager | location (property) | إرجاع CLLocation مزيف / Return fake CLLocation |
-| CLLocationManager | heading (property) | إرجاع CLHeading مزيف / Return fake CLHeading |
-| CNCopyCurrentNetworkInfo | (fishhook) | WiFi BSSID مزيف / Fake WiFi BSSID |
-
----
-
 ## 📝 الإصدار / Version
 
 **v6** — الإصدار الحالي / Current release
