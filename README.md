@@ -57,6 +57,34 @@ By **AhmadDev** | [@t8nee](https://t.me/t8nee)
 
 ---
 
+### الطريقة 3: حقن عبر Esign / Method 3: ESigned Injection
+
+#### 🇸🇦 الشرح بالعربي
+1. افتح تطبيق **Esign** على جهازك
+2. اضغط **+** ← **ملف جديد** ← اختر الـ IPA اللي تبغى تحقن فيه
+3. بعد ما يتحلل الـ IPA، اضغط على اسم التطبيق
+4. اضغط **وظائف مُوسّعة** (Extended Features)
+5. اضغط **حقن Dylib** (Inject Dylib)
+6. اختر ملف `FakeGPS.dylib`
+7. تأكد إن الـ dylib موجود في قائمة **Dylibs المُحقونة**
+8. اضغط **توقيع** (Sign) ← اختر شهادتك
+9. بعد التوقيع، اضغط **تثبيت** (Install)
+10. افتح التطبيق — يظهر زر GPS العائم 🎉
+
+#### 🇺🇸 English Instructions
+1. Open **Esign** on your device
+2. Tap **+** ← **New File** ← select the target IPA
+3. After the IPA is parsed, tap the app name
+4. Tap **Extended Features**
+5. Tap **Inject Dylib**
+6. Select `FakeGPS.dylib`
+7. Confirm the dylib appears in the **Injected Dylibs** list
+8. Tap **Sign** ← select your certificate
+9. After signing, tap **Install**
+10. Open the app — the floating GPS button appears 🎉
+
+---
+
 ## 📋 طريقة الاستخدام / Usage
 
 1. افتح أي تطبيق — يظهر زر GPS عائم
